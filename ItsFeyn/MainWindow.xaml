@@ -1,0 +1,18 @@
+﻿<Window x:Class="ItsFeyn.MainWindow"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        xmlns:d="http://schemas.microsoft.com/expression/blend/2008"
+        xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006"
+        xmlns:local="clr-namespace:ItsFeyn"
+        mc:Ignorable="d"
+        Title="Window1" Height="450" Width="800">
+    <!-- Add navpane on top -->
+    <DockPanel>
+        <WrapPanel Background="DarkSlateGray" DockPanel.Dock="Top" Height="20">
+            <Rectangle x:Name="Color_Rect" Fill="Red" Height="18" Width="18"/>
+        </WrapPanel>
+        <Canvas x:Name="Draw_Canvas" Background="LightSlateGray" MouseDown="Draw_Canvas_MouseDown" MouseUp="Draw_Canvas_MouseUp" MouseMove="Draw_Canvas_MouseMove" MouseWheel="Draw_Canvas_MouseWheel"/>
+
+    </DockPanel>
+    
+</Window>
